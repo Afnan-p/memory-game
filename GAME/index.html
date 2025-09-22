@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎮 Memory Matching Game</h1>
+  <div id="progress-bar">
+  <div id="progress"></div>
+</div>
+
+
+ <div id="stats">
+  Level: <span id="current-level"></span> | ⏱ Time: <span id="time">0</span> sec | 🎯 Moves: <span id="moves">0</span> | ⭐ Score: <span id="score">0</span>
+</div>
+
+
+  <label for="level">Choose Level:</label>
+  <select id="level">
+    <option value="easy">Easy (2x2)</option>
+    <option value="medium" selected>Medium (4x4)</option>
+    <option value="hard">Hard (6x6)</option>
+  </select>
+  <label for="themeSelect">Theme:</label>
+<select id="themeSelect">
+  <option value="fruits" selected>Fruits 🍎</option>
+  <option value="animals">Animals 🐶</option>
+  <option value="flags">Flags 🌍</option>
+</select>
+
+
+  <button id="restart">🔄 Restart Game</button>
+  <br>
+
+  <button class="dark" id="darkModeBtn">🌙 Dark Mode</button>
+
+
+  <!-- <div id="stats">
+  ⏱ Time: <span id="time">0</span> sec | 🎯 Moves: <span id="moves">0</span> | ⭐ Score: <span id="score">0</span>
+</div> -->
+
+  <div id="game-board"></div>
+
+  <h2>🏆 Leaderboard</h2>
+
+<p>
+  Best Time: <span id="best-time">--</span> sec | 
+  Best Moves: <span id="best-moves">--</span> | 
+  Rating: <span id="best-stars">--</span>
+</p>
+
+
+  <!-- 🎉 Win Modal -->
+ 
+<div id="winModal" class="modal">
+  <div class="modal-content">
+    <h2>🎉 You Won!</h2>
+    <p id="winStats"></p>
+    <button id="closeModal">Close</button>
+    <button id="playAgain">Play Again</button>
+    <button id="nextLevel">Next Level 🚀</button> <!-- Added -->
+  </div>
+</div>
+
+<!-- 🏆 Final Modal -->
+<div id="finalModal" class="modal">
+  <div class="modal-content final">
+    <h2>🏆 Congratulations!</h2>
+    <p>You completed <strong>ALL LEVELS</strong>! 🎉🔥</p>
+    <button id="restartAll">Restart from Easy</button>
+    <button id="replayHard">Replay Hard</button>
+  </div>
+</div>
+
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</body>
+
+</html>
