@@ -15,11 +15,6 @@ Test your memory skills by flipping cards, matching pairs, and beating the timer
 
 ---
 
-## 📸 Screenshots  
- 
-
----
-
 ## 🛠️ Tech Stack
 - **HTML5** → Structure  
 - **CSS3** → Styling and animations  
