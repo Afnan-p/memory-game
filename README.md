@@ -52,3 +52,12 @@ cd memory-game/GAME
 # Run index.html in your browser
 
 
+👨‍💻 Author
+------------
+
+* **Afnan**
+* [GitHub](https://github.com/Afnan-p/memory-game)
+* [LinkedIn](https://www.linkedin.com/in/afnan-p-570059364/)
+
+
+
