@@ -42,7 +42,7 @@ Test your memory skills by flipping cards, matching pairs, and beating the timer
 
 ## 📦 Installation
 If you want to run locally:  
-```bash
+
 # Clone the repository
 git clone https://github.com/Afnan-p/memory-game.git
 
@@ -50,6 +50,8 @@ git clone https://github.com/Afnan-p/memory-game.git
 cd memory-game/GAME
 
 # Run index.html in your browser
+
+
 
 
 👨‍💻 Author
